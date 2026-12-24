@@ -1,2 +1,2 @@
 # my-portfolio
-repository for game
+repository for game!
